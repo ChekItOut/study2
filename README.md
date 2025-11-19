@@ -1,10 +1,12 @@
-<img width="755" height="587" alt="image" src="https://github.com/user-attachments/assets/720a7f76-4135-48ef-bb2a-ad5ec9d6188e" /># study2
+# study2
 숏커톤대비 혼자연습
 
 <img width="722" height="672" alt="image" src="https://github.com/user-attachments/assets/698c205f-65b4-4b4a-8d6f-95eaa27f5f87" />
+
 -> 연관관계 안걸어서 ERD table 화살표 안나오는듯..
 
 <img width="3024" height="1413" alt="image" src="https://github.com/user-attachments/assets/d24be5c0-7777-4def-90c5-06b7b3aa24c2" />
+
 -> 이런 느낌
 
 <img width="750" height="555" alt="image" src="https://github.com/user-attachments/assets/81120296-a5b1-45c7-9a0e-6f28b32d1ba0" />
